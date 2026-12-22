@@ -24,3 +24,6 @@ NCProgram/.browser-profile-audit/
 docs/manual-edge-profile/
 docs/manual-temp/
 測試資料/google-doc-qa/
+
+# 測試樣板僅在本機保留，不隨正式網站發布。
+/測試資料/
